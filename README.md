@@ -1,5 +1,7 @@
-# WifiPhisher for ESP32
+# ESP32 WiFi Phisher — user & developer README
 
+[![This fork](https://img.shields.io/badge/Fork-harry934%2FESP32--WiFi--Phisher-blue)](https://github.com/harry934/ESP32-WiFi-Phisher)
+[![Upstream](https://img.shields.io/badge/Upstream-Alexxdal%2FESP32WifiPhisher-lightgrey)](https://github.com/Alexxdal/ESP32WifiPhisher)
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/Alexxdal/WifiPhisher)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Framework](https://img.shields.io/badge/framework-ESP--IDF-red)](https://docs.espressif.com/projects/esp-idf/)
@@ -11,12 +13,34 @@ It runs across the ESP32 family (ESP32/S2/S3/C3/C5/C6 and the M5 Cardputer), sup
 
 > **Legal notice:** this tool is intended strictly for educational purposes and authorized security testing. See the [Disclaimer](#disclaimer) section before use.
 
+## About this repository
+
+| | |
+|---|---|
+| **Your copy (fork)** | [github.com/harry934/ESP32-WiFi-Phisher](https://github.com/harry934/ESP32-WiFi-Phisher) — documentation, guides, and project notes for this workspace |
+| **Original project** | [github.com/Alexxdal/ESP32WifiPhisher](https://github.com/Alexxdal/ESP32WifiPhisher) — source firmware and features |
+| **What we are working on** | Learning and running **authorized** Wi-Fi security testing on **ESP32-S2** (and other ESP32 boards), including flashing firmware, using the web admin UI, and understanding how captive-portal and reconnaissance features work in a **home lab** |
+
+### What this project does (simple explanation)
+
+Imagine a **small Wi-Fi gadget** with no monitor. You plug it in, flash this software, and it broadcasts a Wi-Fi network you can connect to with your phone or laptop. You then open a **website hosted on the gadget itself** and control everything from there:
+
+- See nearby Wi-Fi networks and devices (reconnaissance)
+- Run security-test features (Evil Twin, captive portals, packet capture, and more — see [Features](#features))
+- Save results (logs, handshakes, etc.) for analysis in your lab
+
+It is aimed at **students and security researchers** who want hands-on practice with Wi-Fi attacks **in a legal, controlled setup** — not at attacking strangers’ networks.
+
+**New to ESP32-S2?** Start here: **[ESP32-S2 step-by-step guide](./docs/GETTING_STARTED_ESP32_S2.md)** (install tools → flash → open admin panel).
+
 ## Table of Contents
 
 - [Features](#features)
 - [Supported Hardware](#supported-hardware)
 - [Requirements](#requirements)
+- [About this repository](#about-this-repository)
 - [Getting Started](#getting-started)
+  - [ESP32-S2 beginners](./docs/GETTING_STARTED_ESP32_S2.md)
   - [Option A: Flash the Prebuilt Firmware](#option-a-flash-the-prebuilt-firmware-recommended)
   - [Option B: Build from Source](#option-b-build-from-source)
   - [Monitor Logs](#monitor-logs)
@@ -99,7 +123,7 @@ The fastest way to get started: use the [Online Flasher](https://espwifiphisher.
 
    Open the project in Visual Studio Code and make sure PlatformIO is correctly set up.
 
-   1. Select your target environment (e.g. `esp32s3`) from the PlatformIO toolbar.
+   1. Select your target environment (e.g. `esp32s2` for ESP32-S2, or `esp32s3`) from the PlatformIO toolbar.
    2. Connect your ESP32 board to your computer via USB.
    3. Click **General->Upload**.
    4. Click **Platform->Upload Filesystem Image**
